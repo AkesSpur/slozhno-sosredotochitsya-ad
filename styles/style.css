@@ -6,7 +6,7 @@
   font-family: var(--font-family);
   font-size: var(--font-size);
   line-height: var(--line-height);
-  background: var(--cover-image) center / cover no-repeat, var(--bg-color);
+  background: var(--bg-color) var(--cover-image) center / cover no-repeat;
   background-attachment: fixed;
 }
 
